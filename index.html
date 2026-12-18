@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Mujtaba Travels — Travel Agency in Kabul, Afghanistan</title>
+<meta name="description" content="Al Mujtaba Travels — 15+ years of trusted ticketing, visa processing, Hajj & Umrah packages, hotels and tours in Kabul, Afghanistan. 25,000+ happy travelers. WhatsApp +93 786 555 593." />
+<meta name="theme-color" content="#0F294A" />
+
+<!-- ===== Fonts: Plus Jakarta Sans (EN) + Vazirmatn (Pashto / Dari) ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700;800&family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet" />
+<!-- ===== Font Awesome 6 ===== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="site-body">
+<!-- flag JS early so scroll-reveal styles never hide content when scripts are blocked -->
+<script>document.documentElement.classList.add("js");</script>
+
+<!-- =========================================================
+     1. TOP CONTACT & LANGUAGE BAR
+========================================================= -->
+<div class="topbar">
+  <div class="wrap topbar-in">
+
+    <div class="topbar-side topbar-side--start">
+      <span class="tb-item"><i class="fa-solid fa-location-dot"></i>
+        <span data-i18n="top.address">Office #3, Khost Tower, Jada-e-Maiwand, Kabul 100106, Afghanistan</span>
+      </span>
+      <a class="tb-item tb-item--hide-sm" href="tel:+93786555593"><i class="fa-solid fa-phone"></i>
+        <bdi>+93 786 555 593</bdi>
+      </a>
+      <a class="tb-item tb-item--hide-sm" href="tel:+93777777855"><i class="fa-solid fa-phone"></i>
+        <bdi>+93 777 777 855</bdi>
+      </a>
+    </div>
+
+    <div class="topbar-side topbar-side--end">
+      <span class="tb-support"><span class="pulse-dot"></span><span data-i18n="top.support">24/7 WhatsApp Support</span></span>
+
+      <!-- Language switcher -->
+      <div class="langsw" role="group" aria-label="Language">
+        <button type="button" class="langsw-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="langsw-btn" data-lang="ps">پښتو</button>
+        <button type="button" class="langsw-btn" data-lang="fa">دری</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- =========================================================
+     2. STICKY NAVIGATION
+========================================================= -->
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+
+    <a class="brand" href="#home" aria-label="Al Mujtaba Travels">
+      <!-- Hand-drawn brand mark: gold crescent-wing monogram in a navy roundel -->
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#0F294A" stroke="#D99B26" stroke-width="2"/>
+        <path d="M14 42 C14 26 22 17 32 17 C42 17 50 26 50 42" fill="none" stroke="#D99B26" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M20 42 L32 24 L44 42 L38 42 L32 33 L26 42 Z" fill="#FFFFFF"/>
+        <path d="M12 47 C22 52 42 52 52 47" fill="none" stroke="#D99B26" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">Al Mujtaba <em>Travels</em></span>
+        <span class="brand-sub" data-i18n="brand.sub">شرکت سیاحتی المجتبٰی — Kabul</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link is-active" data-i18n="nav.home">Home</a>
+      <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+      <a href="#visa" class="nav-link" data-i18n="nav.visa">Visa Checker</a>
+      <a href="#packages" class="nav-link" data-i18n="nav.packages">Hajj &amp; Packages</a>
+      <a href="#about" class="nav-link" data-i18n="nav.about">About Us</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      <a class="btn btn-wa nav-wa" href="https://wa.me/93786555593" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i><span data-i18n="nav.wa">WhatsApp</span>
+      </a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-perf" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<!-- =========================================================
+     3. HERO + INTERACTIVE FLIGHT INQUIRY WIDGET
+========================================================= -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="gold-rule" aria-hidden="true"></div>
+
+  <div class="wrap hero-in">
+
+    <!-- Left: headline column -->
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="tick"></span><span data-i18n="hero.eyebrow">Kabul · Afghanistan · Established 2010</span></p>
+
+      <span class="badge-gold"><i class="fa-solid fa-shield-halved"></i><span data-i18n="hero.badge">15+ Years of Trusted Excellence in Kabul</span></span>
+
+      <h1 class="hero-title">
+        <span data-i18n="hero.t1">From Kabul</span><br />
+        <span class="hero-title-gold" data-i18n="hero.t2">to the World.</span>
+      </h1>
+
+      <p class="hero-sub" data-i18n="hero.sub">Airline ticketing, visas, Hajj &amp; Umrah and curated tours — handled end to end by a Kabul team that answers day and night.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#flight"><i class="fa-solid fa-plane-departure"></i><span data-i18n="hero.cta1">Search Flights</span></a>
+        <a class="btn btn-ghost" href="#packages"><i class="fa-solid fa-compass"></i><span data-i18n="hero.cta2">View Packages</span></a>
+      </div>
+
+      <ul class="hero-stats">
+        <li><b>25,000+</b><span data-i18n="stat.travelers">Happy Travelers</span></li>
+        <li><b>15+</b><span data-i18n="stat.years">Years in Kabul</span></li>
+        <li><b>24/7</b><span data-i18n="stat.support">Customer Support</span></li>
+      </ul>
+    </div>
+
+    <!-- Right: boarding-pass flight widget -->
+    <div class="pass reveal" id="flight">
+      <div class="pass-head">
+        <div>
+          <p class="micro" data-i18n="pass.kicker">Flight Inquiry</p>
+          <h2 class="pass-title" data-i18n="pass.title">Plan your trip</h2>
+        </div>
+        <span class="pass-seal" aria-hidden="true"><i class="fa-solid fa-plane"></i></span>
+      </div>
+
+      <!-- Trip type tabs -->
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab is-active" data-trip="round" role="tab"><i class="fa-solid fa-arrows-left-right"></i><span data-i18n="tab.round">Round Trip</span></button>
+        <button type="button" class="tab" data-trip="oneway" role="tab"><i class="fa-solid fa-arrow-right"></i><span data-i18n="tab.oneway">One Way</span></button>
+        <button type="button" class="tab" data-trip="multi" role="tab"><i class="fa-solid fa-layer-group"></i><span data-i18n="tab.multi">Multi-City</span></button>
+      </div>
+
+      <form class="pass-form" id="flightForm" novalidate>
+        <div class="field-grid">
+
+          <label class="field">
+            <span class="micro" data-i18n="f.from">Flying From</span>
+            <span class="control"><i class="fa-solid fa-plane-departure"></i>
+              <select id="fFrom" name="from">
+                <option value="KBL">Kabul (KBL)</option>
+                <option value="HEA">Herat (HEA)</option>
+                <option value="MZR">Mazar-i-Sharif (MZR)</option>
+                <option value="KDH">Kandahar (KDH)</option>
+                <option value="DXB">Dubai (DXB)</option>
+                <option value="IST">Istanbul (IST)</option>
+              </select>
+            </span>
+          </label>
+
+          <label class="field">
+            <span class="micro" data-i18n="f.to">To</span>
+            <span class="control"><i class="fa-solid fa-plane-arrival"></i>
+              <select id="fTo" name="to">
+                <option value="DXB">Dubai (DXB)</option>
+                <option value="JED">Jeddah (JED)</option>
+                <option value="IST">Istanbul (IST)</option>
+                <option value="ISB">Islamabad (ISB)</option>
+                <option value="THR">Tehran (THR)</option>
+                <option value="DEL">Delhi (DEL)</option>
+                <option value="DYU">Dushanbe (DYU)</option>
+                <option value="TAS">Tashkent (TAS)</option>
+                <option value="KBL">Kabul (KBL)</option>
+              </select>
+            </span>
+          </label>
+
+          <label class="field">
+            <span class="micro" data-i18n="f.dep">Departure Date</span>
+            <span class="control"><i class="fa-regular fa-calendar"></i>
+              <input type="date" id="fDep" name="dep" />
+            </span>
+          </label>
+
+          <label class="field" id="retField">
+            <span class="micro" data-i18n="f.ret">Return Date</span>
+            <span class="control"><i class="fa-regular fa-calendar-check"></i>
+              <input type="date" id="fRet" name="ret" />
+            </span>
+          </label>
+
+          <label class="field field--wide">
+            <span class="micro" data-i18n="f.pax">Passengers &amp; Class</span>
+            <span class="control"><i class="fa-solid fa-user-group"></i>
+              <select id="fPax" name="pax">
+                <option value="1 Adult · Economy" data-i18n="pax.1">1 Adult · Economy</option>
+                <option value="2 Adults · Economy" data-i18n="pax.2">2 Adults · Economy</option>
+                <option value="2 Adults + 1 Child · Economy" data-i18n="pax.3">2 Adults + 1 Child · Economy</option>
+                <option value="1 Adult · Business" data-i18n="pax.4">1 Adult · Business</option>
+                <option value="Family (4) · Economy" data-i18n="pax.5">Family (4) · Economy</option>
+              </select>
+            </span>
+          </label>
+        </div>
+
+        <!-- Second leg, only for Multi-City -->
+        <div class="leg2" id="leg2" hidden>
+          <p class="micro leg2-label"><span class="tick"></span><span data-i18n="f.leg2">Second Flight</span></p>
+          <div class="field-grid">
+            <label class="field">
+              <span class="micro" data-i18n="f.from">Flying From</span>
+              <span class="control"><i class="fa-solid fa-plane-departure"></i>
+                <select id="fFrom2">
+                  <option value="DXB">Dubai (DXB)</option>
+                  <option value="JED">Jeddah (JED)</option>
+                  <option value="IST">Istanbul (IST)</option>
+                  <option value="KBL">Kabul (KBL)</option>
+                  <option value="ISB">Islamabad (ISB)</option>
+                </select>
+              </span>
+            </label>
+            <label class="field">
+              <span class="micro" data-i18n="f.to">To</span>
+              <span class="control"><i class="fa-solid fa-plane-arrival"></i>
+                <select id="fTo2">
+                  <option value="KBL">Kabul (KBL)</option>
+                  <option value="DXB">Dubai (DXB)</option>
+                  <option value="IST">Istanbul (IST)</option>
+                  <option value="JED">Jeddah (JED)</option>
+                </select>
+              </span>
+            </label>
+            <label class="field">
+              <span class="micro" data-i18n="f.dep">Departure Date</span>
+              <span class="control"><i class="fa-regular fa-calendar"></i><input type="date" id="fDep2" /></span>
+            </label>
+          </div>
+        </div>
+
+        <button class="btn btn-gold btn-block" type="submit">
+          <i class="fa-brands fa-whatsapp"></i><span data-i18n="f.submit">Send Inquiry on WhatsApp</span>
+        </button>
+        <p class="pass-note"><i class="fa-solid fa-circle-info"></i><span data-i18n="f.note">Opens WhatsApp with your trip details pre-filled — no typing needed.</span></p>
+      </form>
+
+      <!-- The stub: stamped with the formatted trip summary on submit -->
+      <div class="pass-stub" id="passStub" aria-live="polite">
+        <div class="stub-perf" aria-hidden="true"></div>
+        <p class="micro stub-kicker" data-i18n="stub.kicker">Passenger Copy</p>
+        <p class="stub-route" id="stubRoute">KBL <i class="fa-solid fa-plane"></i> DXB</p>
+        <dl class="stub-data">
+          <div><dt data-i18n="f.dep">Departure Date</dt><dd id="stubDep">—</dd></div>
+          <div><dt data-i18n="stub.pax">Passengers</dt><dd id="stubPax">—</dd></div>
+          <div><dt data-i18n="stub.trip">Trip</dt><dd id="stubTrip">—</dd></div>
+        </dl>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     4. SERVICES
+========================================================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.services.kicker">What we do</span></p>
+      <h2 class="sec-title" data-i18n="sec.services.title">Six desks, one trusted office</h2>
+      <p class="sec-sub" data-i18n="sec.services.sub">Everything a traveler needs in Kabul — from the first ticket to the last stamp in your passport.</p>
+    </header>
+
+    <div class="svc-grid">
+
+      <article class="svc svc--feature reveal">
+        <span class="svc-num">01</span>
+        <div class="svc-icon"><i class="fa-solid fa-ticket"></i></div>
+        <h3 data-i18n="svc1.t">Airline Ticketing</h3>
+        <p data-i18n="svc1.d">Confirmed seats on every major carrier flying in and out of Afghanistan, issued same-day with transparent fares.</p>
+        <ul class="svc-tags">
+          <li>Kam Air</li><li>Ariana Afghan Airlines</li><li>Emirates</li><li>Turkish Airlines</li><li>Flydubai</li>
+        </ul>
+        <a class="link-gold" href="https://wa.me/93786555593?text=Hello%20Al%20Mujtaba%20Travels%2C%20I%20need%20an%20airline%20ticket." target="_blank" rel="noopener">
+          <span data-i18n="svc.ask">Ask about this</span><i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+
+      <article class="svc reveal">
+        <span class="svc-num">02</span>
+        <div class="svc-icon"><i class="fa-solid fa-passport"></i></div>
+        <h3 data-i18n="svc2.t">Visa Processing</h3>
+        <p data-i18n="svc2.d">Document check, forms, appointment booking and follow-up until the visa is in your hand.</p>
+        <ul class="svc-tags"><li>UAE / Dubai</li><li>Iran</li><li>Pakistan</li><li>Türkiye</li><li>India</li><li>Central Asia</li></ul>
+        <a class="link-gold" href="#visa"><span data-i18n="svc.check">Check requirements</span><i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="svc svc--gold reveal">
+        <span class="svc-num">03</span>
+        <div class="svc-icon"><i class="fa-solid fa-kaaba"></i></div>
+        <h3 data-i18n="svc3.t">Hajj &amp; Umrah Packages</h3>
+        <p data-i18n="svc3.d">Visa, direct and connecting flights, Haram-view hotels and guides who have made the journey many times.</p>
+        <ul class="svc-tags"><li>Visa included</li><li>Direct flights</li><li>Haram-view hotels</li><li>Experienced guides</li></ul>
+        <a class="link-gold" href="#packages"><span data-i18n="svc.see">See packages</span><i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="svc reveal">
+        <span class="svc-num">04</span>
+        <div class="svc-icon"><i class="fa-solid fa-hotel"></i></div>
+        <h3 data-i18n="svc4.t">Hotels &amp; Airport Transfers</h3>
+        <p data-i18n="svc4.d">Worldwide hotel reservations with negotiated rates, plus pick-up and drop-off in every city we sell.</p>
+        <ul class="svc-tags"><li>190+ countries</li><li>Private transfers</li><li>Meet &amp; greet</li></ul>
+        <a class="link-gold" href="https://wa.me/93786555593?text=Hello%20Al%20Mujtaba%20Travels%2C%20I%20need%20a%20hotel%20and%20airport%20transfer." target="_blank" rel="noopener">
+          <span data-i18n="svc.ask">Ask about this</span><i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+
+      <article class="svc reveal">
+        <span class="svc-num">05</span>
+        <div class="svc-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+        <h3 data-i18n="svc5.t">Domestic Afghanistan Tours</h3>
+        <p data-i18n="svc5.d">Guided road and air tours across the country with licensed drivers, permits and hand-picked lodging.</p>
+        <ul class="svc-tags"><li>Band-e-Amir</li><li>Bamyan</li><li>Herat</li><li>Mazar-i-Sharif</li><li>Kandahar</li></ul>
+        <a class="link-gold" href="#packages"><span data-i18n="svc.see">See packages</span><i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="svc reveal">
+        <span class="svc-num">06</span>
+        <div class="svc-icon"><i class="fa-solid fa-shield-heart"></i></div>
+        <h3 data-i18n="svc6.t">Insurance &amp; Air Cargo</h3>
+        <p data-i18n="svc6.d">Travel medical cover for every itinerary, and coordinated air freight with tracking and customs handling.</p>
+        <ul class="svc-tags"><li>Travel insurance</li><li>Air cargo</li><li>Door-to-door</li></ul>
+        <a class="link-gold" href="https://wa.me/93786555593?text=Hello%20Al%20Mujtaba%20Travels%2C%20I%20need%20travel%20insurance%20%2F%20air%20cargo." target="_blank" rel="noopener">
+          <span data-i18n="svc.ask">Ask about this</span><i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     5. VISA REQUIREMENTS CHECKER
+========================================================= -->
+<section class="section section--sky" id="visa">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.visa.kicker">Interactive checker</span></p>
+      <h2 class="sec-title" data-i18n="sec.visa.title">What do you need, and where?</h2>
+      <p class="sec-sub" data-i18n="sec.visa.sub">Pick a destination to see the documents, processing time and stay validity our Kabul office works with every week.</p>
+    </header>
+
+    <div class="visa-picks reveal" role="tablist">
+      <button type="button" class="pick is-active" data-country="uae"><i class="fa-solid fa-city"></i><span>UAE (Dubai)</span></button>
+      <button type="button" class="pick" data-country="pk"><i class="fa-solid fa-mosque"></i><span>Pakistan</span></button>
+      <button type="button" class="pick" data-country="ir"><i class="fa-solid fa-torii-gate"></i><span>Iran</span></button>
+      <button type="button" class="pick" data-country="tr"><i class="fa-solid fa-moon"></i><span>Türkiye</span></button>
+      <button type="button" class="pick" data-country="sa"><i class="fa-solid fa-kaaba"></i><span data-i18n="visa.sa">Saudi Arabia (Umrah)</span></button>
+      <button type="button" class="pick" data-country="in"><i class="fa-solid fa-heart-pulse"></i><span data-i18n="visa.in">India (Medical / Visit)</span></button>
+    </div>
+
+    <div class="visa-panel reveal" id="visaPanel">
+      <div class="visa-stamp" aria-hidden="true">
+        <span class="stamp-ring"><i class="fa-solid fa-passport"></i></span>
+        <span class="stamp-code" id="stampCode">UAE</span>
+      </div>
+
+      <div class="visa-body">
+        <p class="micro" data-i18n="visa.kicker">Required documents</p>
+        <h3 class="visa-country" id="visaCountry">United Arab Emirates (Dubai)</h3>
+        <ul class="visa-docs" id="visaDocs"></ul>
+
+        <div class="visa-meta">
+          <div class="vm"><span class="micro" data-i18n="visa.time">Processing time</span><b id="visaTime">—</b></div>
+          <div class="vm"><span class="micro" data-i18n="visa.stay">Stay validity</span><b id="visaStay">—</b></div>
+          <div class="vm"><span class="micro" data-i18n="visa.type">Visa type</span><b id="visaType">—</b></div>
+        </div>
+
+        <a class="btn btn-wa" id="visaApply" href="#" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i><span data-i18n="visa.apply">Apply on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     6. PACKAGES (FILTERABLE)
+========================================================= -->
+<section class="section" id="packages">
+  <div class="wrap">
+    <header class="sec-head sec-head--row reveal">
+      <div>
+        <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.pkg.kicker">Departures &amp; deals</span></p>
+        <h2 class="sec-title" data-i18n="sec.pkg.title">Hajj, Umrah &amp; tour packages</h2>
+      </div>
+      <p class="sec-sub" data-i18n="sec.pkg.sub">Fixed departures from Kabul, Herat and Mazar-i-Sharif. Prices are per person on a twin-share basis.</p>
+    </header>
+
+    <div class="filters reveal" role="tablist">
+      <button type="button" class="pill is-active" data-filter="all" data-i18n="flt.all">All Packages</button>
+      <button type="button" class="pill" data-filter="hajj" data-i18n="flt.hajj">Hajj &amp; Umrah</button>
+      <button type="button" class="pill" data-filter="intl" data-i18n="flt.intl">International Deals</button>
+      <button type="button" class="pill" data-filter="dom" data-i18n="flt.dom">Afghanistan Tours</button>
+    </div>
+
+    <div class="pkg-grid" id="pkgGrid">
+
+      <article class="pkg reveal" data-cat="hajj">
+        <div class="pkg-img" style="background-image:url('images/haram.jpg')">
+          <span class="pkg-dur"><i class="fa-regular fa-clock"></i>10 Days</span>
+          <span class="pkg-vip"><i class="fa-solid fa-crown"></i><span data-i18n="pkg.vip">VIP</span></span>
+        </div>
+        <div class="pkg-body">
+          <p class="micro" data-i18n="pkg1.cat">Hajj &amp; Umrah</p>
+          <h3 data-i18n="pkg1.t">Executive Umrah Package</h3>
+          <ul class="pkg-inc">
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg1.i1">Umrah visa + return air ticket</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg1.i2">5★ hotel, 800m from the Haram</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg1.i3">Ziyarat tours in Makkah &amp; Madinah</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg1.i4">Dedicated guide &amp; ground transport</span></li>
+          </ul>
+          <div class="pkg-foot">
+            <p class="pkg-price"><span data-i18n="pkg.from">From</span><b>$1,150</b><span data-i18n="pkg.pp">/ person</span></p>
+            <button class="btn btn-wa pkg-book" data-msg="pkg1"><i class="fa-brands fa-whatsapp"></i><span data-i18n="pkg.book">Book Now</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg reveal" data-cat="intl">
+        <div class="pkg-img" style="background-image:url('images/dubai.jpg')">
+          <span class="pkg-dur"><i class="fa-regular fa-clock"></i>6 Days</span>
+        </div>
+        <div class="pkg-body">
+          <p class="micro" data-i18n="pkg2.cat">International Deal</p>
+          <h3 data-i18n="pkg2.t">Dubai Tourist Getaway</h3>
+          <ul class="pkg-inc">
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg2.i1">30-day tourist visa processing</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg2.i2">4★ hotel in Deira with breakfast</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg2.i3">Desert safari + Burj Khalifa entry</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg2.i4">Airport transfers both ways</span></li>
+          </ul>
+          <div class="pkg-foot">
+            <p class="pkg-price"><span data-i18n="pkg.from">From</span><b>$540</b><span data-i18n="pkg.pp">/ person</span></p>
+            <button class="btn btn-wa pkg-book" data-msg="pkg2"><i class="fa-brands fa-whatsapp"></i><span data-i18n="pkg.book">Book Now</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg reveal" data-cat="intl">
+        <div class="pkg-img" style="background-image:url('images/istanbul.jpg')">
+          <span class="pkg-dur"><i class="fa-regular fa-clock"></i>7 Days</span>
+        </div>
+        <div class="pkg-body">
+          <p class="micro" data-i18n="pkg3.cat">International Deal</p>
+          <h3 data-i18n="pkg3.t">Istanbul Cultural Tour</h3>
+          <ul class="pkg-inc">
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg3.i1">Türkiye e-visa included</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg3.i2">Bosphorus cruise &amp; old city walking tour</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg3.i3">Central hotel, 6 nights</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg3.i4">Daily breakfast + local guide</span></li>
+          </ul>
+          <div class="pkg-foot">
+            <p class="pkg-price"><span data-i18n="pkg.from">From</span><b>$790</b><span data-i18n="pkg.pp">/ person</span></p>
+            <button class="btn btn-wa pkg-book" data-msg="pkg3"><i class="fa-brands fa-whatsapp"></i><span data-i18n="pkg.book">Book Now</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg reveal" data-cat="dom">
+        <div class="pkg-img" style="background-image:url('images/bamyan.jpg')">
+          <span class="pkg-dur"><i class="fa-regular fa-clock"></i>3 Days</span>
+        </div>
+        <div class="pkg-body">
+          <p class="micro" data-i18n="pkg4.cat">Afghanistan Tour</p>
+          <h3 data-i18n="pkg4.t">Bamyan &amp; Band-e-Amir Escape</h3>
+          <ul class="pkg-inc">
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg4.i1">4×4 transport from Kabul</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg4.i2">Bamyan cliffs &amp; Buddha niches</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg4.i3">Boat ride on Band-e-Amir lakes</span></li>
+            <li><i class="fa-solid fa-check"></i><span data-i18n="pkg4.i4">Guesthouse stays &amp; all permits</span></li>
+          </ul>
+          <div class="pkg-foot">
+            <p class="pkg-price"><span data-i18n="pkg.from">From</span><b>$180</b><span data-i18n="pkg.pp">/ person</span></p>
+            <button class="btn btn-wa pkg-book" data-msg="pkg4"><i class="fa-brands fa-whatsapp"></i><span data-i18n="pkg.book">Book Now</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="pkg-empty" id="pkgEmpty" hidden data-i18n="pkg.empty">No packages in this category right now — message us and we will build one for you.</p>
+  </div>
+</section>
+
+<!-- =========================================================
+     7. ABOUT + STATS + TESTIMONIALS
+========================================================= -->
+<section class="section section--sky" id="about">
+  <div class="wrap">
+
+    <div class="about">
+      <div class="about-media reveal">
+        <img src="images/kabul-office.jpg" alt="Jada-e-Maiwand, Kabul — the street where our office sits" loading="lazy" />
+        <div class="about-seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="#D99B26" stroke-width="2"/>
+            <circle cx="60" cy="60" r="47" fill="none" stroke="#D99B26" stroke-width="0.8" stroke-dasharray="3 4"/>
+            <text fill="#D99B26" font-size="10.5" letter-spacing="2.4" font-family="'Plus Jakarta Sans',sans-serif" font-weight="700">
+              <textPath href="#sealPath" startOffset="4%">AL MUJTABA TRAVELS · KABUL · EST. 2010 ·</textPath>
+            </text>
+            <text x="60" y="58" text-anchor="middle" fill="#D99B26" font-size="26" font-weight="800" font-family="'Plus Jakarta Sans',sans-serif">15+</text>
+            <text x="60" y="74" text-anchor="middle" fill="#0F294A" font-size="9" letter-spacing="1.6" font-weight="700" font-family="'Plus Jakarta Sans',sans-serif">YEARS</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.about.kicker">About us</span></p>
+        <h2 class="sec-title" data-i18n="sec.about.title">Fifteen years on the same street</h2>
+        <p data-i18n="sec.about.p1">Al Mujtaba Travels has operated from Jada-e-Maiwand in central Kabul since 2010 — long enough to have issued tickets for three generations of families, and to know exactly which airline flies which route on which day of the week.</p>
+        <p data-i18n="sec.about.p2">We are a working office, not a call center: walk in with your passport and you walk out with a printed itinerary, a confirmed seat and a price you can hold us to.</p>
+
+        <ul class="about-points">
+          <li><i class="fa-solid fa-circle-check"></i><span data-i18n="sec.about.b1">IATA-standard ticketing &amp; fare comparison</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span data-i18n="sec.about.b2">Document review before every visa submission</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span data-i18n="sec.about.b3">Hajj &amp; Umrah licensed guides, season after season</span></li>
+        </ul>
+
+        <div class="counters">
+          <div class="counter"><b data-count="15" data-suffix="+">0</b><span data-i18n="stat.years">Years in Kabul</span></div>
+          <div class="counter"><b data-count="25" data-suffix="K+">0</b><span data-i18n="stat.travelers">Happy Travelers</span></div>
+          <div class="counter"><b data-count="24" data-suffix="/7">0</b><span data-i18n="stat.support">Customer Support</span></div>
+        </div>
+      </div>
+    </div>
+
+    <header class="sec-head sec-head--tight reveal">
+      <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.rev.kicker">Verified travelers</span></p>
+      <h2 class="sec-title" data-i18n="sec.rev.title">What our customers say</h2>
+    </header>
+
+    <div class="rev-grid">
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote data-i18n="rev1.t">Ticket issued in under twenty minutes, and they re-checked my passport dates for free. I fly Dubai–Kabul every month and never once have I waited.</blockquote>
+        <figcaption><b>Ahmad Wali S.</b><span data-i18n="rev1.c">Kabul → Dubai · Business</span></figcaption>
+      </figure>
+
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote data-i18n="rev2.t">Our whole family went for Umrah through Al Mujtaba. The hotel was genuinely within walking distance of the Haram and the guide never left our side.</blockquote>
+        <figcaption><b>Farhana R.</b><span data-i18n="rev2.c">Mazar-i-Sharif · Umrah</span></figcaption>
+      </figure>
+
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote data-i18n="rev3.t">The staff are extremely cooperative. They answered on WhatsApp at two in the morning when my flight was cancelled and had me rebooked by dawn.</blockquote>
+        <figcaption><b>Sayed Jalal H.</b><span data-i18n="rev3.c">Herat → Istanbul · Family</span></figcaption>
+      </figure>
+
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote data-i18n="rev4.t">Visa approved first try. They told me exactly which documents were missing before I paid anything — that honesty is rare in this business.</blockquote>
+        <figcaption><b>Najia Karimi</b><span data-i18n="rev4.c">Kabul · UAE Visa</span></figcaption>
+      </figure>
+
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote data-i18n="rev5.t">Bamyan and Band-e-Amir for three days, everything arranged down to the permits. Fair price, clean guesthouse, no surprises at all.</blockquote>
+        <figcaption><b>Bilal Ahmad Z.</b><span data-i18n="rev5.c">Kabul · Domestic Tour</span></figcaption>
+      </figure>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     8. CONTACT + MAP + INQUIRY FORM
+========================================================= -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="tick"></span><span data-i18n="sec.contact.kicker">Visit or write</span></p>
+      <h2 class="sec-title" data-i18n="sec.contact.title">Our Kabul office</h2>
+      <p class="sec-sub" data-i18n="sec.contact.sub">Walk in on Jada-e-Maiwand, call any of our four lines, or send the form below — it lands straight in our WhatsApp.</p>
+    </header>
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <div class="ci-card">
+          <span class="ci-ico"><i class="fa-solid fa-location-dot"></i></span>
+          <div><span class="micro" data-i18n="c.address">Head office</span>
+            <p>Office #3, Khost Tower, Jada-e-Maiwand, Kabul 100106, Afghanistan</p></div>
+        </div>
+
+        <div class="ci-card">
+          <span class="ci-ico"><i class="fa-solid fa-phone"></i></span>
+          <div><span class="micro" data-i18n="c.phone">Phone &amp; WhatsApp</span>
+            <p class="ci-phones">
+              <a href="tel:+93786555593"><bdi>+93 786 555 593</bdi></a>
+              <a href="tel:+93777777855"><bdi>+93 777 777 855</bdi></a>
+              <a href="tel:+93799555593"><bdi>+93 799 555 593</bdi></a>
+              <a href="tel:+93730555594"><bdi>+93 730 555 594</bdi></a>
+            </p></div>
+        </div>
+
+        <div class="ci-card">
+          <span class="ci-ico"><i class="fa-solid fa-envelope"></i></span>
+          <div><span class="micro" data-i18n="c.email">Email</span>
+            <p><a href="mailto:almujtaba.travels@yahoo.com">almujtaba.travels@yahoo.com</a></p></div>
+        </div>
+
+        <div class="ci-card">
+          <span class="ci-ico"><i class="fa-brands fa-facebook-f"></i></span>
+          <div><span class="micro" data-i18n="c.social">Facebook</span>
+            <p><a href="https://facebook.com" target="_blank" rel="noopener">facebook.com/almujtabatravels</a></p></div>
+        </div>
+
+        <div class="map">
+          <iframe
+            title="Al Mujtaba Travels on Jada-e-Maiwand, Kabul"
+            src="https://www.google.com/maps?q=Jada-e-Maiwand,+Kabul,+Afghanistan&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <div class="form-head">
+          <p class="micro" data-i18n="c.formKicker">Direct inquiry</p>
+          <h3 data-i18n="c.formTitle">Send us your trip</h3>
+          <p data-i18n="c.formSub">We reply on WhatsApp, usually within a few minutes during Kabul hours.</p>
+        </div>
+
+        <form id="inquiryForm" novalidate>
+          <label class="field">
+            <span class="micro" data-i18n="c.name">Full name</span>
+            <span class="control"><i class="fa-regular fa-user"></i><input type="text" id="qName" required data-i18n-ph="c.namePh" placeholder="e.g. Ahmad Wali" /></span>
+          </label>
+
+          <label class="field">
+            <span class="micro" data-i18n="c.phoneF">Phone number</span>
+            <span class="control"><i class="fa-solid fa-phone"></i><input type="tel" id="qPhone" required data-i18n-ph="c.phonePh" placeholder="+93 7XX XXX XXX" /></span>
+          </label>
+
+          <label class="field">
+            <span class="micro" data-i18n="c.service">Service needed</span>
+            <span class="control"><i class="fa-solid fa-list-check"></i>
+              <select id="qService">
+                <option value="Airline Ticket" data-i18n="c.s1">Airline Ticket</option>
+                <option value="Visa Processing" data-i18n="c.s2">Visa Processing</option>
+                <option value="Hajj / Umrah Package" data-i18n="c.s3">Hajj / Umrah Package</option>
+                <option value="Hotel & Transfer" data-i18n="c.s4">Hotel &amp; Transfer</option>
+                <option value="Afghanistan Tour" data-i18n="c.s5">Afghanistan Tour</option>
+                <option value="Insurance / Air Cargo" data-i18n="c.s6">Insurance / Air Cargo</option>
+              </select></span>
+          </label>
+
+          <label class="field">
+            <span class="micro" data-i18n="c.msg">Your message</span>
+            <span class="control control--area"><i class="fa-regular fa-comment-dots"></i><textarea id="qMsg" rows="4" data-i18n-ph="c.msgPh" placeholder="Dates, route, number of travelers…"></textarea></span>
+          </label>
+
+          <button class="btn btn-wa btn-block" type="submit">
+            <i class="fa-brands fa-whatsapp"></i><span data-i18n="c.send">Send on WhatsApp</span>
+          </button>
+          <p class="pass-note"><i class="fa-solid fa-lock"></i><span data-i18n="c.privacy">Your details are only used to answer your inquiry.</span></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     9. FOOTER
+========================================================= -->
+<footer class="footer">
+  <div class="wrap footer-grid">
+
+    <div class="f-col f-brand">
+      <a class="brand" href="#home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#0F294A" stroke="#D99B26" stroke-width="2"/>
+          <path d="M14 42 C14 26 22 17 32 17 C42 17 50 26 50 42" fill="none" stroke="#D99B26" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M20 42 L32 24 L44 42 L38 42 L32 33 L26 42 Z" fill="#FFFFFF"/>
+          <path d="M12 47 C22 52 42 52 52 47" fill="none" stroke="#D99B26" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt">
+          <span class="brand-name">Al Mujtaba <em>Travels</em></span>
+          <span class="brand-sub" data-i18n="brand.sub">شرکت سیاحتی المجتبٰی — Kabul</span>
+        </span>
+      </a>
+      <p class="f-bio" data-i18n="f.bio">A Kabul travel office with 15+ years of ticketing, visa, Hajj &amp; Umrah and tour experience. 25,000+ travelers have departed through our doors — and every one of them had our WhatsApp number.</p>
+      <div class="f-social">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/93786555593" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:almujtaba.travels@yahoo.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="f-col">
+      <h4 data-i18n="f.links">Quick links</h4>
+      <ul>
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#visa" data-i18n="nav.visa">Visa Checker</a></li>
+        <li><a href="#packages" data-i18n="nav.packages">Hajj &amp; Packages</a></li>
+        <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4 data-i18n="f.office">Kabul office</h4>
+      <ul class="f-contact">
+        <li><i class="fa-solid fa-location-dot"></i><span>Office #3, Khost Tower, Jada-e-Maiwand, Kabul 100106, Afghanistan</span></li>
+        <li><i class="fa-solid fa-phone"></i><span><a href="tel:+93786555593"><bdi>+93 786 555 593</bdi></a> · <a href="tel:+93777777855"><bdi>+93 777 777 855</bdi></a></span></li>
+        <li><i class="fa-solid fa-phone"></i><span><a href="tel:+93799555593"><bdi>+93 799 555 593</bdi></a> · <a href="tel:+93730555594"><bdi>+93 730 555 594</bdi></a></span></li>
+        <li><i class="fa-solid fa-envelope"></i><span><a href="mailto:almujtaba.travels@yahoo.com">almujtaba.travels@yahoo.com</a></span></li>
+        <li><i class="fa-regular fa-clock"></i><span data-i18n="f.hours">Open 7 days · WhatsApp answered 24/7</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="wrap fb-in">
+      <p data-i18n="f.copy">© 2026 Al Mujtaba Travels — شرکت سیاحتی المجتبٰی. All Rights Reserved.</p>
+      <p class="f-credit"><i class="fa-solid fa-code"></i><span data-i18n="f.credit">Developed by: M Khalid Zazai 2026 All Rights Reserved.</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a class="fab" href="https://wa.me/93786555593" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="fab-tip" data-i18n="fab.tip">Chat with us · 24/7</span>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
